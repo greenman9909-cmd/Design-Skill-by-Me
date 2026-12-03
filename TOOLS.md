@@ -1,0 +1,23 @@
+﻿# UI/UX Studio — design reference
+
+- Excalidraw — https://github.com/excalidraw/excalidraw
+- GrapesJS — https://github.com/GrapesJS/grapesjs
+- Style Dictionary — https://github.com/style-dictionary/style-dictionary
+- UnoCSS — https://github.com/unocss/unocss
+- Mantine — https://github.com/mantinedev/mantine
+- Chakra UI — https://github.com/chakra-ui/chakra-ui
+- React Aria — https://github.com/adobe/react-spectrum
+- Base UI — https://github.com/mui/base-ui
+- daisyUI — https://github.com/saadeghi/daisyui
+- React Hook Form — https://github.com/react-hook-form/react-hook-form
+- TanStack Table — https://github.com/TanStack/table
+- TanStack Virtual — https://github.com/TanStack/virtual
+- Uppy — https://github.com/transloadit/uppy
+- Vaul — https://github.com/emilkowalski/vaul
+- Swiper — https://github.com/nolimits4web/swiper
+- React Spring — https://github.com/pmndrs/react-spring
+- Phosphor — https://github.com/phosphor-icons/react
+- Tiptap — https://github.com/ueberdosis/tiptap
+- React Flow — https://github.com/xyflow/xyflow
+- Testing Library — https://github.com/testing-library/react-testing-library
+- Lighthouse — https://github.com/GoogleChrome/lighthouse
